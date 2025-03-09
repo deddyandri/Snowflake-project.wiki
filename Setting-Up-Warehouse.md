@@ -21,6 +21,23 @@ click on Admin menu then click Warehouse
 
 ![image](https://github.com/user-attachments/assets/a590c271-e00c-49d8-8352-e9aea3b09bd3)
 
+to setup warehouse, on right upper corner, clock on Warehouse
+
+![image](https://github.com/user-attachments/assets/f8d9ff53-3780-427d-b776-9b27e0ea5835)
+
+a New Warehouse window will appear
+
+![image](https://github.com/user-attachments/assets/6913403e-f949-4f84-bc79-67ae39384336)
+
+change name of warehouse with FIRST_WAREHOUSE
+
+then the type is Standards, and the Size is X-Small
+
+![image](https://github.com/user-attachments/assets/be04e8cc-c8b3-4ce9-b614-30fc4eb6818d)
+
+
+
+
 
 
 
