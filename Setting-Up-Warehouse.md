@@ -47,6 +47,11 @@ tick everything, except for query acceleration, on auto suspend we set it at 5 m
 
 ![image](https://github.com/user-attachments/assets/d6d39164-aac9-46c2-86d9-4a72c149c823)
 
+then click Create Warehouse
+
+the result is, name of warehouse appear, following by type, size and the important thing is our roles as SYSADMIN
+
+![image](https://github.com/user-attachments/assets/42b79e0c-07f2-45ba-b181-5ddde358bad2)
 
 
 
