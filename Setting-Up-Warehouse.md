@@ -39,7 +39,13 @@ on the snowflake website, there are prices for the types and sizes we use.
 
 ![image](https://github.com/user-attachments/assets/410b9ff4-ad2b-47c3-94c6-2fdaf76f5ddb)
 
+there are also an advanced options
 
+![image](https://github.com/user-attachments/assets/6f6908bf-ccbc-445d-a0d6-18be6485fa4c)
+
+tick everything, except for query acceleration, on auto suspend we set it at 5 minutes.
+
+![image](https://github.com/user-attachments/assets/d6d39164-aac9-46c2-86d9-4a72c149c823)
 
 
 
