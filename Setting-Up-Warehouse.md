@@ -53,6 +53,17 @@ the result is, name of warehouse appear, following by type, size and the importa
 
 ![image](https://github.com/user-attachments/assets/42b79e0c-07f2-45ba-b181-5ddde358bad2)
 
+now we move from Admin >> Warehouses to Projects >> Worksheets
+
+![image](https://github.com/user-attachments/assets/1c68206d-a7fb-4cf5-b02a-89b66b235fcb)
+
+click on Our first worksheet
+
+![image](https://github.com/user-attachments/assets/8c5ce9e1-5d10-4ff5-a4e2-6786a3c3f772)
+
+on the righ corner of Worksheet, we can see ACCOUNTADMIN role can use FIRST_WAREHOUSE warehouses 
+
+![image](https://github.com/user-attachments/assets/266594aa-a02e-4d02-9740-0d049eed37f3)
 
 
 
