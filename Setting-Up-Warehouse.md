@@ -35,6 +35,9 @@ then the type is Standards, and the Size is X-Small
 
 ![image](https://github.com/user-attachments/assets/be04e8cc-c8b3-4ce9-b614-30fc4eb6818d)
 
+on the snowflake website, there are prices for the types and sizes we use.
+
+![image](https://github.com/user-attachments/assets/410b9ff4-ad2b-47c3-94c6-2fdaf76f5ddb)
 
 
 
