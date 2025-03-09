@@ -1,5 +1,5 @@
 
-there are 2 ways to setting up Warehouse
+there are 2 ways to set up Warehouse
 
 1. data interface
 
