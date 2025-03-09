@@ -5,9 +5,9 @@
 
 2. from SQL command on worksheet
 
-first we chaneg our role to be SYS ADMIN by click on the left bottom corner
+First, we change our role to SYS ADMIN by clicking on the left bottom corner
 
-![image](https://github.com/user-attachments/assets/184b9b75-1e1b-456b-9afd-d98eb2a75942)
+<image src="https://github.com/user-attachments/assets/184b9b75-1e1b-456b-9afd-d98eb2a75942" width=30% heigh=30% />
 
 then we click on Switch Role , change to SYSADMIN
 
@@ -16,4 +16,12 @@ then we click on Switch Role , change to SYSADMIN
 at the bottom left corner , our role has change to SYSADMIN
 
 ![image](https://github.com/user-attachments/assets/61fd076c-e722-4ad7-b88a-35ed04fb703d)
+
+click on Admin menu then click Warehouse
+
+![image](https://github.com/user-attachments/assets/a590c271-e00c-49d8-8352-e9aea3b09bd3)
+
+
+
+
 
