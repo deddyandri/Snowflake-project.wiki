@@ -112,8 +112,18 @@ to drop warehouse
 ```sql
 DROP WAREHOUSE SECOND_WH 
 ```
-so the warehouse named SECOND_WH erased
+so the warehouse named SECOND_WH has erased
  
 ![image](https://github.com/user-attachments/assets/fca7ab31-5b66-4acd-b9ff-3a47804095d0)
 
+We can also see the condition of the warehouse by clicking on the snowflake logo.
+
+then click on admin and Warehouse
+
+![image](https://github.com/user-attachments/assets/bac90a14-5054-4930-8f81-a7580756afe5)
+
+we can also erase the warehouse by click on 3 dot on the righ sid of warehouse name, then 
+we can choose to resume, drop or edit
+
+![image](https://github.com/user-attachments/assets/01f0cfc5-638e-44fa-90ec-36a02111aede)
 
