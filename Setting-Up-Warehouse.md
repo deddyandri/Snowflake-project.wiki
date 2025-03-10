@@ -80,3 +80,30 @@ after run, SECON_WH status will change from
 into
 
 ![image](https://github.com/user-attachments/assets/18947d24-7a03-4057-a899-07dd5354fad8)
+
+we can also change status from suspended into resume by typing the following
+
+```sql
+ALTER WAREHOUSE SECOND_WH RESUME
+```
+after click run command
+
+the status result is Started
+
+![image](https://github.com/user-attachments/assets/0ace12d1-5428-4263-96be-59675632e900)
+
+we also can change autosuspend tobe 60 second
+
+```sql
+ALTER WAREHOUSE SECOND_WH SET AUTO_SUSPEND = 60
+```
+after run
+
+auto suspend will change from 600 second
+
+![image](https://github.com/user-attachments/assets/e745af45-388f-4a32-8dbc-579cc2b42574)
+
+into 60 second
+
+![image](https://github.com/user-attachments/assets/f0d9493d-840f-41c1-9aba-f035d8b131f7)
+
