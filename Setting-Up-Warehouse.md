@@ -65,7 +65,18 @@ on the righ corner of Worksheet, we can see ACCOUNTADMIN role can use FIRST_WARE
 
 ![image](https://github.com/user-attachments/assets/266594aa-a02e-4d02-9740-0d049eed37f3)
 
-#### Manage Warehouse
+## Manage Warehouse
 
+WE WILL ALTER SECOND_WH warehouse with sql command 
 
+```sql
+ALTER WAREHOUSE SECOND_WH SET WAREHOUSE_SIZE = SMALL
+```
 
+after run, SECON_WH status will change from
+
+![image](https://github.com/user-attachments/assets/18ff12c7-fe8d-4746-96f2-0b28eb879c9c)
+
+into
+
+![image](https://github.com/user-attachments/assets/18947d24-7a03-4057-a899-07dd5354fad8)
