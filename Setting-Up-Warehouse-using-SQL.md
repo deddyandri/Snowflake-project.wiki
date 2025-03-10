@@ -24,3 +24,8 @@ the result is the new warehouse has successfully created
 
 ![image](https://github.com/user-attachments/assets/80ff0fc6-bcc3-46b7-8bc8-cbc88bce34a0)
 
+and also on the right side, we will see name of new warehouse appear
+
+![image](https://github.com/user-attachments/assets/8a2f535f-8475-4512-8786-ef2a2f906848)
+
+
