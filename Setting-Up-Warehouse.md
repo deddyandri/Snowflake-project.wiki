@@ -65,5 +65,7 @@ on the righ corner of Worksheet, we can see ACCOUNTADMIN role can use FIRST_WARE
 
 ![image](https://github.com/user-attachments/assets/266594aa-a02e-4d02-9740-0d049eed37f3)
 
+#### Manage Warehouse
+
 
 
