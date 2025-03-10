@@ -107,3 +107,13 @@ into 60 second
 
 ![image](https://github.com/user-attachments/assets/f0d9493d-840f-41c1-9aba-f035d8b131f7)
 
+to drop warehouse 
+
+```sql
+DROP WAREHOUSE SECOND_WH 
+```
+so the warehouse named SECOND_WH erased
+ 
+![image](https://github.com/user-attachments/assets/fca7ab31-5b66-4acd-b9ff-3a47804095d0)
+
+
